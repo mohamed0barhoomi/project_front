@@ -1,0 +1,123 @@
+.Home_p{
+    height: 700px;
+    background-image: url("./backround_home.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navb_home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(26, 21, 21, 0.3);
+    box-shadow: 0 2px 4px rgba(20, 19, 19, 0.1);
+}
+.navb_home button{
+    background-color: rgb(250, 233, 207,0.5);
+    border: 2px solid rgb(250, 233, 207);
+    border-radius: 12px;
+    margin: 20px;
+}
+.add_ctn{
+    opacity: 0;
+}
+.add_ctn:hover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(250, 233, 207);
+    border-radius: 17px;
+    opacity: 1;
+}
+.student_card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgb(250, 233, 207);
+    border-radius: 17px;
+    padding: 20px;
+    width: 250px;
+    background-color: rgb(250, 233, 207,0.4);
+}
+.student_card button{
+    background-color: rgb(250, 233, 207,0.9);
+    border: 2px solid rgb(250, 233, 207);
+    border-radius: 12px;
+    margin-top: 10px;
+}
+.student_card button:hover{
+    background-color: rgb(250, 233, 207,0.5);
+    border: 2px solid rgb(250, 233, 207);
+    transition: all 0.3s;
+    scale: 1.05;
+    }
+
+.list_student{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.totale_list{
+    background-image: url("./back_generale.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1525px;
+    height: 725px;
+}
+.nav_etudient button{
+    border: 2px solid white;
+    border-radius: 12px;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: black;
+}
+.nav_etudient button:hover{
+    background-color: rgb(250, 233, 207,0.5);
+    border: 2px solid rgb(250, 233, 207);
+}
+.add_ctn .close:hover{
+    background-color: red;
+    border: 2px solid rgba(239, 43, 46 );
+    padding-left:4px ;
+    padding-right: 4px;
+
+}
+.detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(250, 233, 207,0.4);
+    border: 2px solid rgb(250, 233, 207);
+    border-radius:17px ;
+    padding: auto;
+    width: 500px;
+    position: relative;
+    left:35%;
+}
+.detail button{
+    margin-bottom: 10px;
+    background-color: rgb(250, 233, 207,0.5);
+    border: 2px solid rgb(250, 233, 207);
+    border-radius: 12px;
+}
+.detail button:hover{
+    background-color: rgb(250, 233, 207,0.5);
+    border: 2px solid rgb(250, 233, 207);
+    transition: all 0.3s;
+    scale: 1.05;
+}
+.detail_totale{
+    background-image: url("./back_generale.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1525px;
+    height: 725px;
+}
